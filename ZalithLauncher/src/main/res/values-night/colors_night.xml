@@ -2,22 +2,22 @@
 <resources>
     <color name="black_or_white">#FFFFFF</color>
 
-    <color name="background_app">#181818</color>
+    <color name="background_app">#141821</color>
     <color name="background_app_error">#431A1A</color>
     <color name="background_overlay">#464646</color>
-    <color name="background_status_bar">#242424</color>
-    <color name="background_menu_top">#232323</color>
+    <color name="background_status_bar">#1B202B</color>
+    <color name="background_menu_top">#1A2133</color>
     <color name="background_menu_top_error">#E62E0909</color>
-    <color name="background_menu_element">#1F7281</color>
+    <color name="background_menu_element">#2A62C4</color>
     <color name="background_ripple_effect">#DCDCDC</color>
 
     <color name="button_background">#3C3C3C</color>
     <color name="button_background_selected">#5B5B5B</color>
-    <color name="dialog_background">#232323</color>
+    <color name="dialog_background">#1B202B</color>
 
     <color name="menu_bar">#555555</color>
-    <color name="menu_overlay">#BE232323</color>
-    <color name="menu_progress">#888888</color>
+    <color name="menu_overlay">#BE1B202B</color>
+    <color name="menu_progress">#5B93F0</color>
 
     <color name="background_item">#BF2E2E2E</color>
     <color name="background_item_selected">#D8373737</color>
@@ -31,7 +31,7 @@
     <color name="mod_category_fill">#804C4C4C</color>
     <color name="text_background_fill">#B3434343</color>
 
-    <color name="settings_category">#31E2D4</color>
+    <color name="settings_category">#6FA8FF</color>
 
     <color name="icon_color">#FFFFFF</color>
 
